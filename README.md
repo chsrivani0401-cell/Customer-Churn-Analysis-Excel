@@ -2,6 +2,12 @@
 ## Dashboard
 <img width="1887" height="892" alt="Screenshot 2026-11-25 144923" src="https://github.com/user-attachments/assets/84d3f416-4916-489e-8d42-402a59eb1c15" />
 
+Data Quality
+<img width="1395" height="732" alt="Screenshot 2026-11-30 214940" src="https://github.com/user-attachments/assets/b88b07f3-e722-4b2d-91ef-f742eab55ad1" />
+
+Insights
+<img width="1422" height="812" alt="Screenshot 2026-11-30 214926" src="https://github.com/user-attachments/assets/ceb954ac-7e1b-43e9-9cc9-0d8b36cd56ea" />
+
 ## Project Overview
 This project analyzes customer churn patterns using the IBM Telco Customer Churn dataset. The objective is to identify customer segments with higher churn rates and understand factors associated with customer retention.
 
