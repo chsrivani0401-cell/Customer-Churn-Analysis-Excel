@@ -1,4 +1,6 @@
 # Customer Churn & Retention Analysis (Excel)
+## Dashboard
+<img width="1887" height="892" alt="Screenshot 2026-11-25 144923" src="https://github.com/user-attachments/assets/84d3f416-4916-489e-8d42-402a59eb1c15" />
 
 ## Project Overview
 This project analyzes customer churn patterns using the IBM Telco Customer Churn dataset. The objective is to identify customer segments with higher churn rates and understand factors associated with customer retention.
